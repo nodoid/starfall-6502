@@ -1,0 +1,10 @@
+build/
+dist/
+*.o
+*.prg
+*.tap
+*.ssd
+*.xex
+*.d64
+*.map
+*.lst
