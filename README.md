@@ -82,6 +82,6 @@ If you change an example's assembly source, update its four BASIC loaders so the
 
 ## Licence
 
-The source code is released under the MIT licence. See [LICENSE](LICENSE).
+The source code is released under the DILLIGAF licence. See [LICENSE](LICENSE).
 
 The book text is copyright © 2026 Paul F. Johnson. All rights reserved.
